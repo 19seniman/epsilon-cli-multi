@@ -93,7 +93,9 @@ const MAX_ROUNDS = Number(ENV.MAX_ROUNDS || 0);
 function loadAccounts() {
   let raw = null;
   try {
-    raw = JSON.parse(fs.readFileSync(ACCOUNTS_FILE, 'utf8'));
+    // Notepad di Windows bisa menyimpan UTF-8 dengan BOM — buang sebelum parse.
+    const text = fs.readFileSync(ACCOUNTS_FILE, 'utf8').replace(/^\uFEFF/, '');
+    raw = JSON.parse(text);
   } catch (e) {
     if (e.code !== 'ENOENT') throw new Error(`accounts.json tidak bisa dibaca: ${e.message}`);
   }
