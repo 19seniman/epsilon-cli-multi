@@ -1,0 +1,22 @@
+{
+  "name": "epsilon-cli-multi",
+  "version": "2.0.0",
+  "description": "Epsilon Miner multi-account CLI — isolasi sesi per akun, stagger, proxy opsional",
+  "type": "module",
+  "bin": {
+    "epsilon-multi": "./epsilon-multi.js"
+  },
+  "scripts": {
+    "start": "node epsilon-multi.js",
+    "status": "node epsilon-multi.js status"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "19Seniman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/19seniman/epsilon-cli-multi.git"
+  }
+}

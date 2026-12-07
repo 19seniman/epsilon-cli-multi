@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    {
+      "name": "utama",
+      "initData": "query_id=AAH...&user=%7B%22id%22%3A123...%7D&auth_date=1765...&hash=abc123...",
+      "note": "akun pertama",
+      "proxy": ""
+    },
+    {
+      "name": "kedua",
+      "initData": "query_id=AAH...&user=%7B%22id%22%3A456...%7D&auth_date=1765...&hash=def456...",
+      "note": "akun kedua",
+      "proxy": "http://user:pass@127.0.0.1:8080"
+    }
+  ]
+}
