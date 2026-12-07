@@ -1,7 +1,6 @@
 # epsilon-cli-multi — Epsilon Miner multi-akun (mining.epsilons.io)
 
-Versi multi-akun dari `epsilon-cli`. Setiap akun punya file token sendiri, dijalankan berurutan
-dengan jeda, dan opsional lewat proxy masing-masing. Perintahnya sama dengan versi satuan.
+# Register account:  https://t.me/Epsiloncrypto_bot/Epsilon?startapp=EPS-C9392EB9
 
 ```
 ┌──────────────────────────────────────────────┐
@@ -52,29 +51,8 @@ node epsilon-multi.js list
 ## 4) Mulai & klaim mining
 
 ```bash
-node epsilon-multi.js start
-node epsilon-multi.js claim
 node epsilon-multi.js auto --tasks
 ```
-
-## 5) Task
-
-```bash
-node epsilon-multi.js tasks
-node epsilon-multi.js tasks --auto
-node epsilon-multi.js tasks --auto --code ABCD
-```
-
-## Opsi global
-
-| Opsi | Arti |
-|---|---|
-| `--only acc1,acc2` | batasi ke akun tertentu |
-| `--stagger 45` | jeda antar akun dalam detik (default 45) |
-| `--parallel` | jalankan akun bersamaan (stagger diabaikan) |
-| `--dry-run` | tidak mengirim POST: login/start/claim/tasks dilewati |
-| `--json` | keluaran JSON untuk `status` dan `list` |
-| `--quiet`, `-q` | sembunyikan banner dan baris jeda |
 
 ## Mengapa terpisah per akun
 
